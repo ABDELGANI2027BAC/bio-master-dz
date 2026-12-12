@@ -1,0 +1,6 @@
+{
+  "name": "BIO MASTER DZ",
+  "description": "منصة تعليمية ذكية متكاملة لتعلم وفهم وحفظ وإتقان علوم الطبيعة والحياة وفق البرنامج الجزائري للسنة الثالثة ثانوي علوم تجريبية والتحضير لامتحان البكالوريا.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
